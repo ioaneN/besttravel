@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">Best Travel | The Best Way For You To Travel</title>
+  <meta name="description" content="Best Travel - Tours, Flights, Hotels, Transfers, Events and more. Discover Georgia and the world with us." />
+  <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;700&family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa-solid fa-phone"></i> (+995 32) 223 00 90</span>
+        <span><i class="fa-solid fa-envelope"></i> info@besttravel.ge</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#" class="lang active" data-lang="en">EN</a>
+        <span class="divider">|</span>
+        <a href="#" class="lang" data-lang="ka">GE</a>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo-wrap" aria-label="Best Travel home">
+        <img src="logo.jpeg" alt="Best Travel" class="logo-img" onerror="this.style.display='none'" />
+        <div class="logo-text">
+          <span class="logo-best">BEST</span>
+          <span class="logo-travel">TRAVEL</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+995322230090" class="cta-nav"><i class="fa-solid fa-phone"></i> <span data-i18n="nav.call">Call Us</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">Discover the World With Us</p>
+      <h1 class="hero-title" data-i18n="hero.title" data-i18n-html>
+        The Best Way<br/>
+        <span class="accent">For You To Travel</span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero.sub">From the misty peaks of Svaneti to the shores of Punta Cana — we craft unforgettable journeys, tailor-made just for you.</p>
+
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-compass"></i> <span data-i18n="hero.btn1">Discover Our Services</span>
+        </a>
+        <a href="#contact" class="btn btn-outline-light btn-lg">
+          <i class="fa-solid fa-phone"></i> <span data-i18n="hero.btn2">Get In Touch</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>120+</strong><span data-i18n="hero.stat1">Destinations</span></div>
+        <div><strong>15K+</strong><span data-i18n="hero.stat2">Happy Travelers</span></div>
+        <div><strong>25</strong><span data-i18n="hero.stat3">Years Experience</span></div>
+        <div><strong>4.9★</strong><span data-i18n="hero.stat4">Customer Rating</span></div>
+      </div>
+    </div>
+
+    <a href="#services" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="services.kicker">What We Do</span>
+        <h2 data-i18n="services.title">Our Travel Services</h2>
+        <p data-i18n="services.sub">Everything you need for a perfect journey — under one roof.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-plane-departure"></i></div>
+          <h3 data-i18n="svc.flights.t">Flights</h3>
+          <p data-i18n="svc.flights.d">Time your flights to suit your holiday itinerary with the best fares worldwide.</p>
+          <div class="service-tags">
+            <span data-i18n="svc.flights.tag1">Worldwide</span><span data-i18n="svc.flights.tag2">Best Fares</span><span data-i18n="svc.flights.tag3">Flexible</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+          <h3 data-i18n="svc.hotels.t">Hotels</h3>
+          <p data-i18n="svc.hotels.d">Get the best hotel deals — from boutique stays to luxury resorts.</p>
+          <div class="service-tags">
+            <span>3★ – 5★</span><span data-i18n="svc.hotels.tag2">Boutique</span><span data-i18n="svc.hotels.tag3">All-Inclusive</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-van-shuttle"></i></div>
+          <h3 data-i18n="svc.transfers.t">Transfers</h3>
+          <p data-i18n="svc.transfers.d">Your choice of transportation at the best available prices.</p>
+          <div class="service-tags">
+            <span data-i18n="svc.transfers.tag1">Airport</span><span data-i18n="svc.transfers.tag2">Private</span><span data-i18n="svc.transfers.tag3">Group</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h3 data-i18n="svc.events.t">Events / Conferences</h3>
+          <p data-i18n="svc.events.d">Organizing and planning of memorable events and conferences.</p>
+          <div class="service-tags">
+            <span data-i18n="svc.events.tag1">Corporate</span><span data-i18n="svc.events.tag2">Weddings</span><span data-i18n="svc.events.tag3">Galas</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 data-i18n="svc.study.t">Study / Business</h3>
+          <p data-i18n="svc.study.d">Professional organizing of study and business tours abroad.</p>
+          <div class="service-tags">
+            <span data-i18n="svc.study.tag1">Programs</span><span data-i18n="svc.study.tag2">Visa Help</span><span data-i18n="svc.study.tag3">Logistics</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <div class="img-frame img-1"></div>
+        <div class="img-frame img-2"></div>
+        <div class="floating-badge">
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <strong data-i18n="about.badge1">25+ Years</strong>
+            <span data-i18n="about.badge2">Of Experience</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="kicker" data-i18n="about.kicker">About Best Travel</span>
+        <h2 data-i18n="about.title" data-i18n-html>Where Every Journey Begins With <span class="accent">A Story</span></h2>
+        <p data-i18n="about.desc">Best Travel is one of Georgia's most trusted travel companies, dedicated to crafting bespoke experiences for adventurers, families, and dreamers. From the magic of Tbilisi to the mystery of Svaneti, and from European city breaks to Caribbean cruises — we bring the world to you.</p>
+        <ul class="about-list">
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.li1">Personalized itineraries for every traveler</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.li2">24/7 dedicated support during your trip</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.li3">Best price guarantee on flights & hotels</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="about.li4">Local experts in Georgia & beyond</span></li>
+        </ul>
+        <div class="about-actions">
+          <a href="#services" class="btn btn-primary" data-i18n="about.btn1">Our Services</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="about.btn2">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <span class="kicker" style="color:#5dffd6" data-i18n="cta.kicker">Ready When You Are</span>
+        <h2 data-i18n="cta.title">Have a destination in mind?</h2>
+        <p data-i18n="cta.desc">Reach out to our travel experts — we'll answer all your questions and help you choose the perfect trip. No obligation, just friendly advice.</p>
+      </div>
+      <div class="cta-buttons">
+        <a href="tel:+995322230090" class="btn btn-light btn-lg">
+          <i class="fa-solid fa-phone"></i> (+995 32) 223 00 90
+        </a>
+        <a href="mailto:info@besttravel.ge" class="btn btn-outline-light btn-lg">
+          <i class="fa-solid fa-envelope"></i> info@besttravel.ge
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="rev.kicker">Travelers Love Us</span>
+        <h2 data-i18n="rev.title">What Our Clients Say</h2>
+      </div>
+
+      <div class="testi-grid">
+        <article class="testi-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p data-i18n="rev.t1">"Best Travel made our honeymoon in Punta Cana truly magical. From booking flights to airport transfers — every detail was perfect."</p>
+          <div class="testi-author">
+            <div class="avatar">NM</div>
+            <div>
+              <strong data-i18n="rev.t1.name">Nino & Mariam</strong>
+              <span data-i18n="rev.t1.role">Tbilisi, Georgia</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p data-i18n="rev.t2">"The Svaneti adventure tour was beyond expectations. Incredible guides, stunning views and seamless organization. Highly recommended!"</p>
+          <div class="testi-author">
+            <div class="avatar">DK</div>
+            <div>
+              <strong data-i18n="rev.t2.name">David K.</strong>
+              <span data-i18n="rev.t2.role">Adventure Traveler</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p data-i18n="rev.t3">"They organized our entire corporate event in Batumi — flights, hotel, transfers and conference logistics. Flawless execution."</p>
+          <div class="testi-author">
+            <div class="avatar">AK</div>
+            <div>
+              <strong data-i18n="rev.t3.name">Anna K.</strong>
+              <span data-i18n="rev.t3.role">Business Client</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="contact.kicker">Get In Touch</span>
+        <h2 data-i18n="contact.title" data-i18n-html>Let's Talk About Your <span class="accent">Next Trip</span></h2>
+        <p data-i18n="contact.sub">Pick up the phone, send a quick email, or stop by our office in Tbilisi — we'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-cards">
+        <a href="tel:+995322230090" class="contact-card">
+          <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+          <h3 data-i18n="contact.call.t">Call Us</h3>
+          <p data-i18n="contact.call.d">Talk directly to our travel experts</p>
+          <span class="cc-detail">(+995 32) 223 00 90</span>
+          <span class="cc-detail">(+995 592) 222 367</span>
+          <span class="cc-action" data-i18n-html>
+            <span data-i18n="contact.call.a">Tap to call</span> <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+
+        <a href="mailto:info@besttravel.ge" class="contact-card highlight">
+          <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3 data-i18n="contact.email.t">Email Us</h3>
+          <p data-i18n="contact.email.d">We'll get back within a few hours</p>
+          <span class="cc-detail">info@besttravel.ge</span>
+          <span class="cc-action">
+            <span data-i18n="contact.email.a">Send email</span> <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+
+        <a href="https://www.google.com/maps/place/Best+Travel/@41.7086293,44.779213,17z/data=!4m14!1m7!3m6!1s0x40447331a195bd37:0x6ca9bcce3724b34e!2sBest+Travel!8m2!3d41.7086293!4d44.779213!16s%2Fg%2F11c74cyt0y!3m5!1s0x40447331a195bd37:0x6ca9bcce3724b34e!8m2!3d41.7086293!4d44.779213!16s%2Fg%2F11c74cyt0y?entry=ttu&g_ep=EgoyMDI2MDUwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="contact-card">
+          <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3 data-i18n="contact.visit.t">Visit Us</h3>
+          <p data-i18n="contact.visit.d">Drop by for a coffee and a chat</p>
+          <span class="cc-detail" data-i18n="contact.visit.addr1">Ilia Chavchavadze Avenue 2 , Tbilisi</span>
+          <span class="cc-detail" data-i18n="contact.visit.addr2">Tbilisi, Georgia</span>
+          <span class="cc-action">
+            <span data-i18n="contact.visit.a">Open in Maps</span> <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+      </div>
+
+      <div class="contact-hours">
+        <div class="hours-block">
+          <i class="fa-regular fa-clock"></i>
+          <div>
+            <strong data-i18n="contact.hours.t">Working Hours</strong>
+            <span data-i18n="contact.hours.d">Mon – Fri: 10:00 – 19:00 · Sat: 11:00 – 16:00 · Sun: Closed</span>
+          </div>
+        </div>
+        <div class="hours-socials">
+          <span data-i18n="contact.follow">Follow us:</span>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo-wrap footer-logo">
+          <img src="logo.jpeg" alt="Best Travel" class="logo-img" onerror="this.style.display='none'" />
+          <div class="logo-text">
+            <span class="logo-best">BEST</span>
+            <span class="logo-travel">TRAVEL</span>
+          </div>
+        </div>
+        <p data-i18n="footer.desc">The best way for you to travel — Georgia's trusted partner for tours, flights, hotels and unforgettable experiences worldwide.</p>
+        <div class="contact-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.quick">Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.svcs">Our Services</h4>
+        <ul>
+          <li><a href="#services" data-i18n="svc.flights.t">Flights</a></li>
+          <li><a href="#services" data-i18n="svc.hotels.t">Hotels</a></li>
+          <li><a href="#services" data-i18n="svc.transfers.t">Transfers</a></li>
+          <li><a href="#services" data-i18n="svc.events.t">Events / Conferences</a></li>
+          <li><a href="#services" data-i18n="svc.study.t">Study / Business</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.contact">Contact Info</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer.addr">Ilia Chavchavadze Avenue 2 , Tbilisi</span></li>
+          <li><i class="fa-solid fa-phone"></i> (+995 32) 2230090</li>
+          <li><i class="fa-solid fa-mobile"></i> (+995 592) 222 367</li>
+          <li><i class="fa-solid fa-envelope"></i> info@besttravel.ge</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p data-i18n="footer.copy">&copy; 2026 Best Travel. All rights reserved. | Tel.: (+995 32) 223 00 90</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
